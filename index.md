@@ -6,6 +6,8 @@ layout: default
 
 ## [](#header-2)News
 
+**December 2026:** End November/December ended with many submissions of proposals/papers, following one more paper rejection to make our day!   
+
 **November 2026:** Extremely happy to have received another Top Reviewers Award … this time at ACM CCS 2026!
 
 **October 2026:** Our paper "IBTpoline: Flexible, Robust, and Intel IBT-compliant System Call Hooking" got accepted at ATC 2026. Congrats, to Alex for leading this work and to the rest of the authors!!!  
