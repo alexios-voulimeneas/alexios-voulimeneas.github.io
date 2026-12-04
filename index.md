@@ -6,7 +6,7 @@ layout: default
 
 ## [](#header-2)News
 
-**December 2026:** End November/December ended with many submissions of proposals/papers, following one more paper rejection to make our day!   
+**December 2026:** We submitted many proposals and one paper, and of course we also got another paper rejection!
 
 **November 2026:** Extremely happy to have received another Top Reviewers Award … this time at ACM CCS 2026!
 
