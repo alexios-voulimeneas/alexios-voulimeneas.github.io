@@ -6,6 +6,8 @@ layout: default
 
 ## [](#header-2)News
 
+**December 2026:** "Another One Bites the Dust" ... Another rejection, this time to get upgraded Google Antigravity access!
+
 **December 2026:** We submitted many proposals and one paper, and of course we also got another paper rejection!
 
 **November 2026:** Extremely happy to have received another Top Reviewers Award … this time at ACM CCS 2026!
